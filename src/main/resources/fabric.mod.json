@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "godvisuals",
+  "version": "${version}",
+  "name": "GOD VISUALS",
+  "description": "A clean and stylish visual client-side mod.",
+  "authors": [
+    "GOD VISUALS"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.godvisuals.GodVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
